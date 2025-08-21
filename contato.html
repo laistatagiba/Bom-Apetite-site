@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bom Apetite🍴</title>
+  <style>
+    body { font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #b30e0e; color: #fff; margin: 0; }
+    header { background:#b30e0e; padding: 15px; text-align: center; }
+    nav a { color: #fffea7; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 20px; }
+    footer { background: #ff5c5c; text-align: center; padding: 10px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bom Apetite🍴</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Fale Conosco</h2>
+    <p>Tem dúvidas, sugestões ou quer fazer uma reserva? Entre em contato conosco através de nossos canais ou preencha o formulário abaixo.</p>
+    <img src="img/tele.png" alt="Contato com o restaurante" width="300">
+
+    <!-- Seção de informações de contato -->
+    <section>
+      <h3>Informações de Contato</h3>
+      <ul>
+        <li><strong>Endereço:</strong> Rua das Delícias, 123 – Centro, Sua Cidade</li>
+        <li><strong>Telefone:</strong> (11) 1234-5678</li>
+        <li><strong>Email:</strong> contato@bomapetite.com.br</li>
+        <li><strong>Horário de Funcionamento:</strong> Segunda a Domingo: 11h às 23h</li>
+      </ul>
+      <img src="img/mapa.jpg" alt="Mapa do restaurante" width="500">
+    </section>
+
+    <!-- Seção de formulário de contato -->
+    <section>
+      <h3>Envie sua Mensagem</h3>
+      <form action="#" method="post">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Bom Apetite - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
